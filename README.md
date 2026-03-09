@@ -116,8 +116,6 @@ src/main/java/com/literalura
 ```
 ## Demo
 
-> Puedes reemplazar estas rutas por tus capturas reales cuando subas el proyecto.
-
 ![Menu principal](docs/images/pantalla_principal.png)
 
 
