@@ -16,27 +16,6 @@
 
 Aplicación de consola desarrollada con Spring Boot para construir un catálogo de libros y autores consumiendo la API **Gutendex**, transformando la respuesta JSON y persistiendo datos en **PostgreSQL**.
 
-## Tabla de contenido
-
-- [Demo](#demo)
-- [Funcionalidades](#funcionalidades)
-- [Arquitectura](#arquitectura)
-- [Modelo de datos](#modelo-de-datos)
-- [Tecnologías](#tecnologías)
-- [Configuración del entorno](#configuración-del-entorno)
-- [Ejecución](#ejecución)
-- [Flujos de prueba](#flujos-de-prueba)
-- [Estructura del proyecto](#estructura-del-proyecto)
-- [Checklist del desafío](#checklist-del-desafío)
-- [Publicar en GitHub](#publicar-en-github)
-
-## Demo
-
-> Puedes reemplazar estas rutas por tus capturas reales cuando subas el proyecto.
-
-![Menu principal](docs/images/menu-principal.png)
-![Busqueda por titulo](docs/images/busqueda-libro.png)
-![Listado autores vivos](docs/images/autores-vivos.png)
 
 ## Funcionalidades
 
@@ -105,34 +84,14 @@ GutendexClient   Repositories (JPA)
 
 ```sql
 CREATE DATABASE literalura;
+
 ```
-
-### 3. Variables de entorno (recomendado)
-
-PowerShell:
-
-```powershell
-$env:DB_URL="jdbc:postgresql://localhost:5432/literalura"
-$env:DB_USERNAME="postgres"
-$env:DB_PASSWORD="TU_PASSWORD_REAL"
-```
-
-El proyecto ya está preparado para leer estas variables desde `application.properties`.
-
 ## Ejecución
 
 ```bash
 mvn clean compile
 mvn spring-boot:run
 ```
-
-## Flujos de prueba
-
-- Buscar `Don Quixote`.
-- Repetir la búsqueda para validar que no se duplique por `gutendexId`.
-- Listar autores vivos en `1605` y `1950`.
-- Filtrar idioma `en` y luego `es`.
-- Probar opciones inválidas en menú y validar mensajes.
 
 ## Estructura del proyecto
 
@@ -155,24 +114,11 @@ src/main/java/com/literalura
     ├── CatalogService.java
     └── ConsoleMenuService.java
 ```
+## Demo
 
-## Checklist del desafío
+> Puedes reemplazar estas rutas por tus capturas reales cuando subas el proyecto.
 
-- [x] Configuración del proyecto Spring Boot
-- [x] Consumo de API con `HttpClient`
-- [x] Parseo JSON con Jackson (`@JsonAlias`, `@JsonIgnoreProperties`)
-- [x] Persistencia con Spring Data JPA + PostgreSQL
-- [x] Menú por consola con 5+ opciones
-- [x] Búsqueda por título y listado de libros
-- [x] Listado de autores y autores vivos por año
-- [x] Estadísticas por idioma con derived queries
+![Menu principal](docs/images/pantalla_principal.png)
 
-## Publicar en GitHub
 
-```bash
-git add .
-git commit -m "docs: improve readme for final delivery"
-git branch -M main
-git remote add origin https://github.com/TU_USUARIO/TU_REPO.git
-git push -u origin main
-```
+
